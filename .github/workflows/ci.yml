@@ -34,8 +34,8 @@ jobs:
       REDIS_URL: redis://redis:6379/1
 
     steps:
-    - uses: actions/checkout@v2
-    - uses: crystal-lang/install-crystal@v1
+    - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2
+    - uses: crystal-lang/install-crystal@47f17b5ecff0cc09e96fa95f5220311329bf4bc8 # v1
       with:
         crystal: ${{matrix.crystal_version}}
     - run: printenv
